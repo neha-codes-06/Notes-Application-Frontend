@@ -73,7 +73,7 @@ function Dashboard(){
             setSelectedNoteId(null)
             setShowModal(false)
             setTitle("");
-            setContent("")
+            setContent("");
            
             getNotes()
 
